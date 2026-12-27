@@ -1355,6 +1355,7 @@ function App() {
         </a>
         <nav className="nav-links">
           <a href="/">← Main studio</a>
+          <a href="/side-bets/parlay">Parlays</a>
           <a className="sb-nav-anchor" href="#macro">Macro</a>
           <a className="sb-nav-anchor" href="#sectors">Sectors</a>
           <a className="sb-nav-anchor" href="#compute">Compute</a>

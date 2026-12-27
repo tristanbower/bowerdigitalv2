@@ -1,0 +1,18 @@
+/* Side Bets skin for the parlay builder. app.js, core.js and style.css are copied from the builder; everything site-specific lives here. */
+:root{--bg:#08080a;--p1:#101013;--p2:#1a1a1e;--ln:#2b2b2f;--tx:#ece9e2;--t2:#b3b0a9;--t3:#8b8983;--am:#ece9e2;--ink:#08080a;--hit:#1f8f63;--hitx:#4cc794;--miss:#4a4a4e;--warn:#e0a15e;--bad:#e8604c;--r:0px;--hotbg:#0c1d16;--cd:Inter,'Helvetica Neue',sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--serif:'Instrument Serif','Times New Roman',serif}
+body{font-family:Inter,'Helvetica Neue',sans-serif;font-size:14.5px}
+h1,h2{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.01em}h1{font-size:40px}h2{font-size:29px}h3{font-size:15px;font-weight:600;line-height:1.3}
+.brand{font:400 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;align-items:center;gap:10px;min-height:32px}.brand i{width:6px;height:6px;border-radius:50%;background:var(--tx)}
+.brand:hover{text-decoration:underline;text-underline-offset:5px}
+#nav a{font:400 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;border-bottom-width:1px;padding:12px 0 11px}#nav .ext{margin-left:auto}#fresh{font:400 11.5px var(--mono)}
+.seg button,.gm b,.btn,select,#bar,#bar span{letter-spacing:0}.seg button{font:400 12.5px var(--mono);padding:0 16px}.seg button[aria-pressed=true]{background:var(--tx);color:var(--ink);box-shadow:none}
+.gm b{font:500 14px/1.35 var(--mono)}.gm small{font-size:12px}.gm[aria-pressed=true] small,.gm.soon[aria-pressed=true] small:first-of-type{color:#45433e}.gm.soon small:first-of-type{color:var(--hitx)}
+.pk{font:500 15.5px/1.35 Inter,sans-serif}.pr b{font:500 21px/1.1 var(--mono)}.pr span{font-family:var(--mono);font-size:12px}.bp b{font:700 15px/1 var(--mono)}.ph{font-family:var(--mono);font-size:13px}
+.bdg .n i{font:400 11px/1 var(--mono)}.bdg .n b{font:700 21px/1.1 var(--mono)}.bdg .say{font-size:14px}
+.btn{font:500 14px Inter,sans-serif}.btn.sm{font-size:13.5px}.add{font-family:var(--mono);font-weight:400}.step output{font:500 16px var(--mono)}.kv dd{font-family:var(--mono);font-weight:500;font-size:13.5px}
+.bks caption{font:500 15.5px Inter,sans-serif}.bks td b{font:700 15.5px var(--mono)}.bks td,.lad td{font-family:var(--mono);font-size:13px}.lad small{font-family:Inter,sans-serif}.bks input{font-family:var(--mono);font-size:16px}.tagb{font:500 11.5px Inter,sans-serif;border-radius:0}
+.slip,.auto,.det,#toast,#bar{border-radius:0}.big div b{font:500 25px/1.15 var(--mono)}.ver b{font:500 17px/1.3 Inter,sans-serif}.one b{font:700 15.5px var(--mono)}.sr .r b{font:500 16px/1.3 var(--mono)}.pull{font:italic 400 30px/1.15 var(--serif)}
+#bar{font:500 15px var(--mono)}#bar span{font-size:14px}svg text{font:500 11px var(--mono)}
+.foot{max-width:1240px;margin:36px auto 0;padding:18px 14px 26px;border-top:1px solid var(--ln)}.foot p{margin:0;max-width:76ch;font-size:12.5px;color:var(--t3)}
+@media(min-width:1000px){.foot{padding:18px 24px 30px}.leg:hover{background:#0f0f12}}
+@media(max-width:560px){.brand{font-size:10.5px;letter-spacing:.06em}#nav{gap:18px}}

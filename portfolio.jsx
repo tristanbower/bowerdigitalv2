@@ -32,7 +32,7 @@ const SERVICES = [
   {
     n: "03",
     name: "Side Bets",
-    desc: "A free weekly note on the charts I'm watching — macro plots, ratios worth tracking, the occasional half-formed trade idea.",
+    desc: "A free weekly note: macro economics, sports betting EV, and the bets I'm making myself.",
     price: "Free · weekly",
     href: "research.html",
     external: true,

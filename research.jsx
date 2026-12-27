@@ -4,8 +4,8 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // COMPLIANCE NOTE — DO NOT REMOVE
 // ─────────────────────────────────────────────────────────────────────────────
-// This page must never mention any current or past employer (e.g. BMO),
-// professional license (e.g. IIROC), or any registered role. Side Bets is
+// This page must never mention any current or past employer, professional
+// license, or registered role. Side Bets is
 // framed as personal commentary, not investment advice. The "Side Bets"
 // name itself is part of the compliance posture — keep the casual tone
 // throughout. No buy/sell calls in marketing copy.
@@ -57,18 +57,22 @@ function useClock() {
 const WHAT_YOU_GET = [
   {
     n: "01",
-    name: "Macro charts",
-    desc: "Rate spreads, credit, breadth, dollar, energy. The handful of charts I personally check every Sunday.",
+    name: "Macro economics",
+    desc: "Rates, credit, breadth, the dollar, energy. The handful of charts I check every Sunday, each one sourced and dated.",
+    href: "/side-bets",
+    cta: "Open the terminal",
   },
   {
     n: "02",
-    name: "Ratios worth watching",
-    desc: "XLF/XLU, copper/gold, HYG/IEF, and stranger ones. When they move, why they move, what they're telling me.",
+    name: "Sports betting EV",
+    desc: "Build a parlay and see its true odds next to what the book pays. Every leg shows how often it hit in the last 5 and 10 games, and the best price I can find.",
+    href: "/side-bets/parlay",
+    cta: "Open the parlay builder",
   },
   {
     n: "03",
-    name: "Trade ideas",
-    desc: "Discretionary or systematic, when I've got one I like enough to put my own money on. Marked as such — no track record claimed, no skin asked of you.",
+    name: "My bets (tailwinds)",
+    desc: "When I like something enough to put my own money on it, the trend behind it goes here. Marked as mine. No track record claimed, no skin asked of you.",
   },
 ];
 
@@ -85,13 +89,13 @@ function RHero() {
         <span className="serif italic">Side Bets</span>
       </h1>
       <p className="r-hero-tagline serif italic">
-        A weekly note on the charts I'm watching.
+        Macro, sports odds, and the bets I'm making.
       </p>
 
       <div className="r-hero-bottom">
         <p className="r-hero-blurb">
-          Macro plots, ratios that are telling me something, the occasional
-          half-formed trade idea. Free, weekly-ish, no schedule beyond "when
+          Macro economics, the real odds behind sports bets, and where my own
+          money is going. Free, weekly-ish, no schedule beyond "when
           there's something worth saying." <span className="under">Read by hand,
           written by hand.</span>
         </p>
@@ -122,11 +126,12 @@ function WhatYouGet() {
             <div className="service-n">{s.n}</div>
             <div className="service-name serif italic">{s.name}</div>
             <p className="service-desc">{s.desc}</p>
+            {s.href && <p className="r-info-go"><MagLink href={s.href}>{s.cta}</MagLink></p>}
           </div>
         ))}
       </div>
       <p className="r-info-disclaimer">
-        — <em>Side Bets is personal commentary, not investment advice. For
+        — <em>Side Bets is personal commentary, not investment or betting advice. For
         informational and entertainment purposes only. Do your own research.</em>
       </p>
     </section>
@@ -324,9 +329,10 @@ function App() {
         <nav className="nav-links">
           <a href="/">← Main studio</a>
           <a href="/work">Work</a>
-          <a href="/side-bets">Terminal</a>
-          <a href="#what-youll-get">What you'll get</a>
-          <a href="#subscribe">Subscribe</a>
+          <a href="/side-bets">Macro</a>
+          <a href="/side-bets/parlay">Parlays</a>
+          <a className="sb-nav-anchor" href="#what-youll-get">What you'll get</a>
+          <a className="sb-nav-anchor" href="#subscribe">Subscribe</a>
           <button className="theme-toggle" onClick={() => setTweak("invert", !tweaks.invert)} aria-label="Toggle theme">
             {tweaks.invert ? "DARK" : "LIGHT"}
           </button>

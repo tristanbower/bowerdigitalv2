@@ -3,8 +3,11 @@
     { "source": "/research", "destination": "/research.html" },
     { "source": "/work", "destination": "/work.html" },
     { "source": "/work/:slug", "destination": "/work-detail.html" },
-    { "source": "/side-bets", "destination": "/side-bets.html" }
+    { "source": "/side-bets", "destination": "/side-bets.html" },
+    { "source": "/side-bets/parlay", "destination": "/parlay.html" },
+    { "source": "/parlay-data/:file(slate|model|ledger).json", "destination": "https://raw.githubusercontent.com/tristanbower/bowerdigitalv2/parlay-data/:file.json" }
   ],
+  "git": { "deploymentEnabled": { "parlay-data": false } },
   "headers": [
     {
       "source": "/styles.css",
@@ -14,6 +17,12 @@
     },
     {
       "source": "/(.*)\\.jsx",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/parlay/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
       ]
