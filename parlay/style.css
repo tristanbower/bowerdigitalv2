@@ -59,3 +59,10 @@ svg{display:block;width:100%;height:auto;overflow:visible}svg text{paint-order:s
 @media(min-width:1240px){.row{grid-template-columns:44px minmax(0,1fr) 322px 84px 44px}.bdg{grid-column:3;grid-row:1;margin:0}.pr{grid-column:4}.add:not(.s){grid-column:5}.row .sub{grid-column:2/-1}}
 
 @media(hover:hover) and (pointer:fine){.fil select,.fil input{font-size:14px}}
+
+#stale button{text-decoration:underline;text-underline-offset:3px;font-weight:700;color:inherit;min-height:34px;padding:0 2px}
+#rep{width:min(540px,94vw);max-height:92dvh;overflow:auto;background:var(--p1);color:var(--tx);border:1px solid var(--ln);border-radius:14px;padding:18px}
+#rep::backdrop{background:#000a}
+.rep-l{display:grid;gap:6px;color:var(--t2);font-size:14px;margin-bottom:12px}
+.rep-l select,.rep-l textarea{background:var(--bg);border:1px solid var(--ln);border-radius:var(--r);min-height:44px;padding:10px 11px;font:inherit;color:var(--tx);width:100%}
+#rep-sum{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1px solid var(--ln);border-radius:var(--r);padding:11px 12px;font:13px/1.55 Barlow,sans-serif;color:var(--t2);max-height:190px;overflow:auto;margin:0 0 14px}
