@@ -66,3 +66,23 @@ svg{display:block;width:100%;height:auto;overflow:visible}svg text{paint-order:s
 .rep-l{display:grid;gap:6px;color:var(--t2);font-size:14px;margin-bottom:12px}
 .rep-l select,.rep-l textarea{background:var(--bg);border:1px solid var(--ln);border-radius:var(--r);min-height:44px;padding:10px 11px;font:inherit;color:var(--tx);width:100%}
 #rep-sum{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1px solid var(--ln);border-radius:var(--r);padding:11px 12px;font:13px/1.55 Barlow,sans-serif;color:var(--t2);max-height:190px;overflow:auto;margin:0 0 14px}
+
+/* Sports and posted game markets */
+.fil select{min-width:0;max-width:100%;text-overflow:ellipsis}
+.fil .sport-pick{flex:1 1 180px}
+.market{border-top:1px solid var(--ln);margin-bottom:20px;overflow-wrap:anywhere}
+.market-title{padding:12px;background:var(--p1)}
+.market-title small,.compare small{font-size:12px;color:var(--t2)}
+.market-title h3{margin:5px 0}
+.market-title span{color:var(--am);font-size:13px}
+.choice,.compare{display:flex;align-items:center;gap:10px}
+.choice{border-bottom:1px solid var(--ln);padding:4px 8px}
+.choice .add{flex:none}
+.compare{flex:1;min-width:0;justify-content:space-between;text-align:left;padding:8px 0;min-height:52px}
+.compare b{font-weight:500;min-width:0}
+.compare span{font:600 16px var(--mono,monospace);text-align:right;flex:none}
+.compare small{display:block;font:400 12px/1.5 Inter,sans-serif}
+.compare:hover span,.compare[aria-expanded=true] span{color:var(--am)}
+.sl>div,.sl small{overflow-wrap:anywhere;min-width:0}
+.market-slip>div,.market-slip small{grid-column:1/3}
+@media(max-width:400px){.fil.quick .seg{width:100%}.fil.quick .seg button{padding:0 5px;flex:1 0 auto}}
