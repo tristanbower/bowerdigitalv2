@@ -1,57 +1,78 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Bower Digital — Custom websites & web apps · Toronto</title>
-<meta name="description" content="Bower Digital is a one-person studio in Toronto building custom websites and web apps. Fixed prices, live preview links, and no bloat." />
-<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bower Digital — Websites & web apps, Toronto</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Bower Digital — Websites & web apps, Toronto"><meta property="og:description" content="Fast websites, web apps and automations for small businesses. Fixed price, live preview, one person accountable."><meta property="og:type" content="website"><meta property="og:url" content="https://bowerdigital.com/">
+<meta name="description" content="Bower Digital builds fast websites, web apps and automations for small businesses in Toronto. Fixed price, live preview, one person accountable. Start an inquiry.">
+<style>
+*{box-sizing:border-box}html,body{overflow-x:hidden;max-width:100%}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#faf9f6;line-height:1.5}
+a{color:inherit}header{position:sticky;top:0;background:rgba(250,249,246,.95);border-bottom:1px solid #e5e0d5;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.logo{font-weight:800;letter-spacing:-.02em}.logo span{color:#b45309}nav a{margin-left:18px;text-decoration:none;font-weight:600;font-size:15px}
+.cta{background:#111;color:#fff!important;padding:10px 16px;border-radius:999px}
+main{max-width:1080px;margin:auto;padding:0 20px}
+.hero{padding:64px 0 44px}.kicker{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#b45309}
+h1{font-size:clamp(40px,8vw,76px);line-height:.98;letter-spacing:-.04em;margin:14px 0}
+h1 em{font-family:Georgia,serif;font-weight:400}
+.lede{font-size:clamp(18px,3vw,23px);max-width:680px;color:#3f3a33}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.btn{display:inline-block;padding:15px 24px;border-radius:999px;background:#111;color:#fff;text-decoration:none;font-weight:700}
+.btn.alt{background:#fff;color:#111;border:1px solid #d8d2c4}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+.proof div{background:#fff;border:1px solid #e5e0d5;border-radius:16px;padding:16px}.proof b{display:block;font-size:22px}
+section{padding:44px 0;border-top:1px solid #e5e0d5}h2{font-size:clamp(30px,5vw,46px);letter-spacing:-.03em;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.card{background:#fff;border:1px solid #e5e0d5;border-radius:18px;padding:22px}.card h3{margin:0 0 8px;font-size:21px}.price{font-weight:800;color:#b45309}
+.work a{display:block;text-decoration:none}.work p{color:#57534a}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.steps div{padding:18px;background:#111;color:#fff;border-radius:16px}.steps b{color:#fbbf24}
+form{display:grid;gap:12px;max-width:680px}label{font-weight:700;font-size:14px}
+input,select,textarea{width:100%;padding:14px;border:1px solid #cfc8b8;border-radius:12px;font:inherit;background:#fff}
+button{padding:16px;border:0;border-radius:999px;background:#b45309;color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.note{color:#6b665c;font-size:14px}footer{padding:36px 20px;border-top:1px solid #e5e0d5;color:#6b665c;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;max-width:1080px;margin:auto}
+@media(max-width:760px){h1{font-size:42px}header{padding:12px 16px}.cta{padding:9px 13px;font-size:14px}main{padding:0 16px}nav a:not(.cta){display:none}.proof,.grid,.steps{grid-template-columns:1fr}.hero{padding-top:40px}.btn{width:100%;text-align:center}}
+</style></head><body>
+<header><div class="logo">BOWER<span>.</span>DIGITAL</div><nav><a href="#work">Work</a><a href="#services">Services</a><a class="cta" href="#inquiry">Start a project</a></nav></header>
+<main>
+<div class="hero"><div class="kicker">Toronto · One-person studio</div>
+<h1>I build websites and tools that <em>make businesses money.</em></h1>
+<p class="lede">Fast, clear websites, web apps and automations for small businesses. Fixed price up front, a live preview while I build, and one person accountable from first call to launch.</p>
+<div class="buttons"><a class="btn" href="#inquiry">Start an inquiry →</a><a class="btn alt" href="#work">See the work</a></div>
+<div class="proof"><div><b>669</b>states mapped on Globe of Ages</div><div><b>Live</b>client sites shipped in Ontario</div><div><b>1 person</b>you talk to the builder</div></div></div>
 
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<section id="work"><h2>Recent work</h2><p>Real products, live on the internet. Tap one.</p>
+<div class="grid work">
+<a class="card" href="https://globeofages.com"><h3>Globe of Ages ↗</h3><p>All of human history on one interactive globe. Drag the timeline from 3500 BCE to today.</p></a>
+<a class="card" href="#inquiry"><h3>MoreSun Electric</h3><p>Company website for an Ontario electrical contractor: EV charging, solar, battery storage, quote flow.</p></a>
+<a class="card" href="#inquiry"><h3>Custom business tools</h3><p>Dashboards, CRMs and automations that replace a stack of subscriptions with one tool built for your workflow.</p></a>
+</div></section>
 
-<link rel="stylesheet" href="styles.css?v=2" />
+<section id="services"><h2>What I can build for you</h2>
+<div class="grid">
+<div class="card"><h3>Websites</h3><p>Landing pages and company sites that load fast and say one clear thing.</p><p class="price">Fixed quote per project</p></div>
+<div class="card"><h3>Web apps</h3><p>Dashboards, booking, quoting and internal tools, scoped to what the work needs.</p><p class="price">Fixed quote per project</p></div>
+<div class="card"><h3>Automation</h3><p>Connect your forms, email, spreadsheets and AI so busywork runs itself.</p><p class="price">Fixed quote per project</p></div>
+</div></section>
 
-<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
-<script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8006788-2f49-484e-9adb-7c5c061239f01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WRF7MR79');</script>
-<!-- End Google Tag Manager -->
-</head>
-<body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WRF7MR79" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+<section><h2>How it works</h2><div class="steps">
+<div><b>1 · Talk</b><p>Free 20-minute call or email. We scope it together.</p></div>
+<div><b>2 · Quote</b><p>Fixed price in a couple of business days. No surprises.</p></div>
+<div><b>3 · Build</b><p>You watch a live preview link and give feedback as it grows.</p></div>
+<div><b>4 · Ship</b><p>Launch, hand-off, optional upkeep retainer.</p></div>
+</div></section>
 
-<div id="root"></div>
-
+<section id="inquiry"><h2>Start an inquiry</h2>
+<p>Tell me what you want to build. I read every inquiry myself and reply within a couple of business days.</p>
+<form id="f">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>What do you need?<select name="type"><option>Website</option><option>Web app / tool</option><option>Automation</option><option>Not sure yet</option></select></label>
+<label>Budget<select name="budget"><option>Under $1,000</option><option>$1,000–$5,000</option><option>$5,000+</option><option>Not sure</option></select></label>
+<label>About the project<textarea name="msg" rows="5" required placeholder="What does your business do, and what should this do for you?"></textarea></label>
+<button type="submit">Send inquiry →</button>
+<p class="note">Opens your email app addressed to bowerdigitalinc@gmail.com with everything filled in. Prefer direct? <a href="mailto:bowerdigitalinc@gmail.com">bowerdigitalinc@gmail.com</a></p>
+</form></section>
+</main>
+<footer><span>© 2027 Bower Digital · Toronto, Ontario</span><span><a href="https://globeofages.com">Globe of Ages</a></span></footer>
 <script>
-  // custom cursor positioning
-  document.addEventListener("mousemove", (e) => {
-    document.body.style.setProperty("--mx", e.clientX + "px");
-    document.body.style.setProperty("--my", e.clientY + "px");
-  });
-  // grow on interactive
-  document.addEventListener("mouseover", (e) => {
-    const t = e.target;
-    if (t.closest && t.closest("a, button, .work-row, .service-card, .r-info-card, .r-issue-card, .tool-card, input, textarea, select")) {
-      document.body.classList.add("cursor-big");
-    }
-  });
-  document.addEventListener("mouseout", (e) => {
-    const t = e.target;
-    if (t.closest && t.closest("a, button, .work-row, .service-card, .r-info-card, .r-issue-card, .tool-card, input, textarea, select")) {
-      document.body.classList.remove("cursor-big");
-    }
-  });
-</script>
-
-<script type="text/babel" src="tweaks-panel.jsx?v=2"></script>
-<script type="text/babel" src="pattern-bg.jsx?v=2"></script>
-<script type="text/babel" src="projects-data.jsx?v=2"></script>
-<script type="text/babel" src="portfolio.jsx?v=3"></script>
-</body>
-</html>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(this);
+var body='Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nNeed: '+d.get('type')+'\nBudget: '+d.get('budget')+'\n\n'+d.get('msg');
+location.href='mailto:bowerdigitalinc@gmail.com?subject='+encodeURIComponent('Project inquiry — '+d.get('type'))+'&body='+encodeURIComponent(body);});
+</script></body></html>
