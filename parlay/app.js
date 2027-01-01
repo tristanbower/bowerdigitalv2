@@ -78,12 +78,13 @@ function Board(){if(S.mode==='lines')return head()+lines();const mk=[...new Set(
 const and=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.slice(-1),haveBk=lg=>Object.keys(BOOKS).filter(b=>legs.some(l=>(!lg||l.lg===lg)&&l.bks?.[b]));
 const srcNote=()=>{const h=haveBk(S.lg);return (S.bk?BOOKS[S.bk]+' only. ':h.length?'Prop prices from '+and(h.map(b=>BOOKS[b]))+'. ':'')+'Open a leg to enter another price.'};
 const propSports=['NFL','NBA','NHL']
+const PRI=['NFL','NBA','NHL','NCAAB','NCAAF','UFC']
 function head(){
   const sports=[...new Set([...propSports,'UFC',...[...offers.keys()].flatMap(m=>[m.lg,m.sport]),S.lg].filter(Boolean))]
-  const extra=sports.slice(4).sort()
+  const pri=PRI.filter(x=>sports.includes(x)),rest=sports.filter(x=>!PRI.includes(x)).sort()
   return `<div class="fil sportbar">${seg('mode',[['props','Player props'],['lines','Game lines']])}
-  ${sel('lg',[['','All sports'],...sports.slice(0,4).concat(extra).map(x=>[x,esc(x)])],'Sport or league')}</div>
-  <div class="fil quick">${seg('lg',[['','All sports'],...sports.slice(0,4).map(x=>[x,x])])}</div>`
+  ${sel('lg',[['','All sports'],...pri.concat(rest).map(x=>[x,esc(x)])],'Sport or league')}</div>
+  <div class="fil quick">${seg('lg',[['','All sports'],...pri.slice(0,6).map(x=>[x,x])])}</div>`
 }
 function lines(){
   return marketsHTML({offers,S:{...S,bk:S.gameBook},esc,sel:(k,o,lab)=>sel(k==='bk'?'gameBook':k,o,lab),
