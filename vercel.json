@@ -111,17 +111,17 @@
     },
     {
       "source": "/work",
-      "destination": "/#work",
+      "destination": "/#index",
       "permanent": false
     },
     {
       "source": "/work.html",
-      "destination": "/#work",
+      "destination": "/#index",
       "permanent": false
     },
     {
       "source": "/work/:slug",
-      "destination": "/#work",
+      "destination": "/#index",
       "permanent": false
     }
   ]
